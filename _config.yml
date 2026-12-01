@@ -1,3 +1,5 @@
 title: Wing Eraser Legal
 description: Terms and privacy policies for Wing Eraser apps.
 theme: jekyll-theme-minimal
+include:
+  - ".well-known"
