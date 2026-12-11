@@ -1,6 +1,9 @@
 ---
 title: Pocketarium Terms and Conditions (17 November 2026)
-layout: default
+layout: legal
+description: Archived Pocketarium terms and conditions, effective 17 November 2026.
+canonical: /pocketarium/terms/
+sitemap: false
 permalink: /pocketarium/archive/2026-11-17/terms/
 ---
 

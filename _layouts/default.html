@@ -1,18 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.lang | default: 'en' }}">
   <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <title>{{ page.title | default: site.title }}</title>
-    <meta name="description" content="{{ site.description }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    {%- assign meta_title = page.title | default: site.title -%}
+    {%- assign meta_description = page.description | default: site.description -%}
+    {%- assign meta_image = page.og_image | default: '/assets/img/pocketarium-banner.png' -%}
+    {%- assign og_image_width = page.og_image_width | default: 1024 -%}
+    {%- assign og_image_height = page.og_image_height | default: 500 -%}
+    {%- assign og_image_alt = page.og_image_alt | default: 'Pocketarium — Every Pokémon. One pocket.' -%}
+    <title>{{ meta_title }}</title>
+    <meta name="description" content="{{ meta_description | escape }}">
+    <meta name="author" content="Wing Eraser">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#1B2226">
+    {%- assign canonical_url = page.canonical | default: page.url -%}
+    <link rel="canonical" href="{{ canonical_url | absolute_url }}">
+    <link rel="icon" href="{{ '/assets/img/wing-eraser-mark.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/assets/img/wing-eraser-mark.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ meta_title }}">
+    <meta property="og:description" content="{{ meta_description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ meta_image | absolute_url }}">
+    <meta property="og:image:width" content="{{ og_image_width }}">
+    <meta property="og:image:height" content="{{ og_image_height }}">
+    <meta property="og:image:alt" content="{{ og_image_alt }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ meta_title }}">
+    <meta name="twitter:description" content="{{ meta_description | escape }}">
+    <meta name="twitter:image" content="{{ meta_image | absolute_url }}">
   </head>
   <body>
-    <main class="wrapper">
-      <section>
-        {{ content }}
-      </section>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Wing Eraser home">
+          <span class="brand-mark" aria-hidden="true">WE</span>
+          <span>Wing Eraser</span>
+        </a>
+        {% if page.nav == 'app' %}
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-app" href="{{ '/pocketarium/#features' | relative_url }}">Features</a>
+          <a class="nav-app" href="{{ '/pocketarium/#screenshots' | relative_url }}">Screenshots</a>
+          <a class="nav-app" href="{{ '/pocketarium/#testing' | relative_url }}">Closed testing</a>
+          <a class="nav-app" href="{{ '/pocketarium/privacy/' | relative_url }}">Privacy</a>
+          <a class="nav-cta" href="https://groups.google.com/g/pocketarium-testers" target="_blank" rel="noopener">Join testing</a>
+        </nav>
+        {% endif %}
+      </div>
+    </header>
+
+    <main id="main">
+      {{ content }}
     </main>
+
+    {%- assign is_pocketarium = false -%}
+    {%- if page.url contains '/pocketarium/' -%}{%- assign is_pocketarium = true -%}{%- endif -%}
+    <footer class="site-footer">
+      <div class="wrap footer-grid{% unless is_pocketarium %} footer-grid-simple{% endunless %}">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="{{ '/' | relative_url }}">
+            <span class="brand-mark" aria-hidden="true">WE</span>
+            <span>Wing Eraser</span>
+          </a>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/pocketarium/' | relative_url }}">Pocketarium</a>
+        </nav>
+        {% if is_pocketarium %}
+        <nav aria-label="Legal and support">
+          <h2>Legal &amp; support</h2>
+          <a href="{{ '/pocketarium/privacy/' | relative_url }}">Privacy Policy</a>
+          <a href="{{ '/pocketarium/terms/' | relative_url }}">Terms &amp; Conditions</a>
+        </nav>
+        {% endif %}
+      </div>
+      <div class="wrap footer-legal">
+        {% if is_pocketarium %}
+        <p>Pocketarium</p> is an unofficial, fan-made app. It is not affiliated with, endorsed by, sponsored by, or approved by Nintendo, Creatures Inc., GAME FREAK inc., or The Pokémon Company. Pokémon and Pokémon character names are trademarks of their respective owners. Pokémon data is provided by PokéAPI.</p>
+        {% endif %}
+        <p>© 2026 Wing Eraser</p>
+      </div>
+    </footer>
+
+    {% if page.lightbox %}
+    <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+      <button class="lightbox-close" type="button" aria-label="Close image">&times;</button>
+      <img class="lightbox-image" alt="">
+    </dialog>
+    <script src="{{ '/assets/js/lightbox.js' | relative_url }}"></script>
+    {% endif %}
   </body>
 </html>

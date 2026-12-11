@@ -1,6 +1,7 @@
 ---
 title: Pocketarium Terms and Conditions
-layout: default
+layout: legal
+description: The licence, fan-made status, acceptable use, and other terms for using Pocketarium.
 permalink: /pocketarium/terms/
 ---
 

@@ -1,5 +1,19 @@
-title: Wing Eraser Legal
-description: Terms and privacy policies for Wing Eraser apps.
-theme: jekyll-theme-minimal
+title: Wing Eraser
+description: Independent Android apps by Wing Eraser.
+url: "https://wingeraser.github.io"
+baseurl: ""
+lang: en
+author: Wing Eraser
+
+plugins:
+  - jekyll-sitemap
+
 include:
   - ".well-known"
+
+exclude:
+  - README
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

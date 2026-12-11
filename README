@@ -1,2 +1,39 @@
-Hello World
-Welcome to my empty github.io page.
+# wingeraser.github.io
+
+Personal site for **Wing Eraser**, an independent Android app developer.
+Hosts the Pocketarium app site and its legal documents. Published with GitHub
+Pages from this repository.
+
+## Pages
+
+- `/` — personal about page with a link to Pocketarium
+- `/pocketarium/` — app landing page
+- `/pocketarium/privacy/` — privacy policy
+- `/pocketarium/terms/` — terms and conditions
+- `/.well-known/assetlinks.json` — Android App Links verification
+
+## Assets
+
+The Wing Eraser mark is `assets/img/wing-eraser-mark.svg`, with a 512 px PNG
+for the Apple touch icon. `assets/img/wing-eraser-og.png` is the social preview
+for the personal site.
+
+Screenshots, the Pocketarium logo, and the feature graphic are sourced from the
+`pokedex` project. The feature rows use the raw app screenshots from
+`pokedex/store_assets/Pocketarium/screenshots/en/`; the gallery uses the Play
+Store marketing exports. They are WebP exports at 540/1080 px, with the tablet
+image at 960/1280 px.
+
+The color tokens in `assets/css/site.css` come from
+`pokedex/branding/logo-palette.md`.
+
+## Building
+
+GitHub Pages builds the site automatically. There is no separate build step
+for deployment. The site uses Jekyll layouts, the `jekyll-sitemap` plugin, and
+plain CSS with no client-side JavaScript.
+
+Closed-testing links point to the Pocketarium Testers Google Group and the Play
+testing URLs. When the public Play Store listing is live, replace those CTAs
+with the store URL and add `downloadUrl` to the JSON-LD block in
+`pocketarium/index.html`.

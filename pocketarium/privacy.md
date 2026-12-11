@@ -1,6 +1,7 @@
 ---
 title: Pocketarium Privacy Policy
-layout: default
+layout: legal
+description: How Pocketarium handles data, what stays on your device, and the choices you control.
 permalink: /pocketarium/privacy/
 ---
 

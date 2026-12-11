@@ -1,6 +1,9 @@
 ---
 title: Pocketarium Privacy Policy (17 November 2026)
-layout: default
+layout: legal
+description: Archived Pocketarium privacy policy, effective 17 November 2026.
+canonical: /pocketarium/privacy/
+sitemap: false
 permalink: /pocketarium/archive/2026-11-17/privacy/
 ---
 
