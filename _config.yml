@@ -12,7 +12,7 @@ include:
   - ".well-known"
 
 exclude:
-  - README
+  - DEVELOPMENT.md
   - Gemfile
   - Gemfile.lock
   - node_modules
