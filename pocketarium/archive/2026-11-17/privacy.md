@@ -306,6 +306,9 @@ keeping your device and Google Account secure.
 | Delete backups | Settings → Backup → History |
 | Delete all data | Settings → Data → Delete all data (optionally including Google Drive backups) |
 
+For the full deletion steps, including Google Drive backups and email requests, see
+[Delete your Pocketarium data](https://wingeraser.github.io/pocketarium/data-deletion/).
+
 ---
 
 ## 10. Your rights
