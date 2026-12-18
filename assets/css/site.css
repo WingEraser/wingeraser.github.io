@@ -315,13 +315,13 @@ a {
 }
 
 .hero .button-primary,
-.testing-card .button-primary {
+.download-card .button-primary {
   background: var(--cyan);
   color: var(--ink);
 }
 
 .hero .button-primary:hover,
-.testing-card .button-primary:hover {
+.download-card .button-primary:hover {
   background: var(--cyan-light);
 }
 
@@ -374,7 +374,7 @@ a {
 .hero-copy,
 .hero-art,
 .hub-card,
-.testing-card > * {
+.download-card > * {
   min-width: 0;
 }
 
@@ -831,9 +831,9 @@ a {
   }
 }
 
-/* Closed testing */
+/* Download */
 
-.testing-card {
+.download-card {
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(180px, auto);
   gap: 32px;
@@ -844,49 +844,48 @@ a {
   color: var(--paper);
 }
 
-.testing-card .eyebrow {
+.download-card .eyebrow {
   color: var(--teal-light);
 }
 
-.testing-card :focus-visible {
+.download-card :focus-visible {
   outline-color: var(--cyan);
 }
 
-.testing-card h2 {
+.download-card h2 {
   margin-bottom: 0.35em;
 }
 
-.testing-card p {
+.download-card p {
   color: rgba(244, 247, 247, 0.78);
 }
 
-.testing-card a {
+.download-card a {
   color: var(--teal-light);
 }
 
-.testing-action {
+.download-action {
   display: grid;
   justify-items: center;
   gap: 10px;
 }
 
-.testing-meta {
+.download-meta {
   margin: 0;
   color: var(--metal);
   font-size: 0.82rem;
 }
 
-
 @media (max-width: 760px) {
-  .testing-card {
+  .download-card {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .testing-action {
+  .download-action {
     justify-items: start;
   }
 
-  .testing-action .button {
+  .download-action .button {
     width: 100%;
   }
 }
