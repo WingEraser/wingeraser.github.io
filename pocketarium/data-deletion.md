@@ -1,5 +1,6 @@
 ---
 title: Delete your Pocketarium data
+description: How to delete your Pocketarium trainer data, backups, and app settings.
 layout: default
 permalink: /pocketarium/data-deletion/
 ---
