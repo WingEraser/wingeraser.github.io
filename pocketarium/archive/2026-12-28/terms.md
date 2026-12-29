@@ -1,19 +1,19 @@
 ---
-title: Pocketarium Terms and Conditions (17 November 2026)
+title: Pocketarium Terms and Conditions (28 December 2026)
 layout: legal
-description: Archived Pocketarium terms and conditions, effective 17 November 2026.
+description: Archived Pocketarium terms and conditions, effective 28 December 2026.
 canonical: /pocketarium/terms/
 sitemap: false
-permalink: /pocketarium/archive/2026-11-17/terms/
+permalink: /pocketarium/archive/2026-12-28/terms/
 ---
 
-> **Archived version — effective 17 November 2026.** The current version is at
+> **Archived version — effective 28 December 2026.** The current version is at
 > [https://wingeraser.github.io/pocketarium/terms/](https://wingeraser.github.io/pocketarium/terms/).
 
 # Pocketarium Terms and Conditions
 
-**Last updated:** 17 November 2026<br>
-**Effective date:** 17 November 2026
+**Last updated:** 28 December 2026<br>
+**Effective date:** 28 December 2026
 
 **Canonical version of these Terms:**
 https://wingeraser.github.io/pocketarium/terms/
@@ -66,9 +66,9 @@ Open-source components are governed by their own licences, listed in the app und
 
 Pocketarium is an **unofficial, fan-made** companion application. It is **not
 affiliated with, endorsed by, sponsored by, or approved by** Nintendo, Creatures
-Inc., GAME FREAK inc., or The Pokémon Company.
+Inc., GAME FREAK inc., or their affiliates.
 
-Pokémon, Pokémon character names, Pokémon artwork, and related marks are the
+Third-party character names, artwork, and related marks are the
 property of their respective owners. All such content is used for informational
 and entertainment purposes only. Nothing in these Terms grants you any rights in
 that content, and your use of it is at your own risk.
@@ -81,7 +81,7 @@ promptly.
 
 ## 4. Third-party data and services
 
-Pokémon data is derived from [PokéAPI](https://pokeapi.co) and bundled into the
+Creature data is derived from [PokéAPI](https://pokeapi.co) and bundled into the
 app. Game data, stats, type matchups, evolutions, and availability information may
 be incomplete, outdated, or inaccurate, and may change between game versions.
 
@@ -206,7 +206,7 @@ available"**, without warranties of any kind, express or implied, including
 merCHANTABILITY, fitness for a particular purpose, non-infringement, accuracy, and
 uninterrupted or error-free operation.
 
-We do not warrant that Pokémon data, stats, type calculations, team analysis,
+We do not warrant that creature data, stats, type calculations, team analysis,
 recommendations, or any other in-app information is accurate, complete, or suitable
 for competitive play. The Service is a fan tool, not an official source.
 

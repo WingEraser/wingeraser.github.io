@@ -7,8 +7,8 @@ permalink: /pocketarium/terms/
 
 # Pocketarium Terms and Conditions
 
-**Last updated:** 17 November 2026<br>
-**Effective date:** 17 November 2026
+**Last updated:** 28 December 2026<br>
+**Effective date:** 28 December 2026
 
 **Canonical version of these Terms:**
 https://wingeraser.github.io/pocketarium/terms/

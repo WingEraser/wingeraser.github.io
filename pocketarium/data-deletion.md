@@ -46,4 +46,4 @@ Analytics) is covered by Google's own controls. You can reset or delete your
 Android Advertising ID in **Android Settings → Privacy → Ads**, and turn off
 crash reporting or usage analytics in **Settings → Analytics**.
 
-*Last updated: 17 November 2026.*
+*Last updated: 28 December 2026.*

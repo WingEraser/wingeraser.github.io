@@ -7,8 +7,8 @@ permalink: /pocketarium/privacy/
 
 # Pocketarium Privacy Policy
 
-**Last updated:** 17 November 2026<br>
-**Effective date:** 17 November 2026
+**Last updated:** 28 December 2026<br>
+**Effective date:** 28 December 2026
 
 **Canonical version of this policy:**
 https://wingeraser.github.io/pocketarium/privacy/
