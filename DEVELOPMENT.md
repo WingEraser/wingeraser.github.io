@@ -137,7 +137,15 @@ GitHub Pages builds the site automatically on push. There is no separate build
 step for deployment. The site uses Jekyll layouts, the `jekyll-sitemap` plugin,
 plain CSS, and a small vanilla JavaScript lightbox on the Pocketarium page.
 
-The app is published on Google Play:
-https://play.google.com/store/apps/details?id=com.wingeraser.pocketarium
+The app is in closed testing on Google Play. Testers join the Pocketarium
+Testers Google Group:
 
-The download CTAs and the JSON-LD `downloadUrl` point to that listing.
+https://groups.google.com/g/pocketarium-testers
+
+then use the Play testing link:
+
+https://play.google.com/apps/testing/com.wingeraser.app.pocketarium
+
+The Play Store listing is:
+
+https://play.google.com/store/apps/details?id=com.wingeraser.app.pocketarium

@@ -13,13 +13,13 @@ permalink: /pocketarium/privacy/
 **Canonical version of this policy:**
 https://wingeraser.github.io/pocketarium/privacy/
 
-Pocketarium is an unofficial, fan-made Pokédex and team-building app for Android,
+Pocketarium is an unofficial, fan-made creature catalog and team-building app for Android,
 published by **Ka Wing Chin** ("Pocketarium", "we", "us", "our"). This
 policy explains what information the app handles, why, and what you can do about
 it.
 
 This policy applies to the Pocketarium Android application (package
-`com.wingeraser.pocketarium`) (the "Service"). It does not apply to third-party
+`com.wingeraser.app.pocketarium`) (the "Service"). It does not apply to third-party
 sites or apps we link to.
 
 The policy is published at the URL above so it can be updated without an app
@@ -32,7 +32,7 @@ If you do not agree with this policy, please do not use the Service.
 ## 1. The short version
 
 - **We do not operate a server that stores your trainer data.** Your teams,
-  Pokédex progress, favorites, profile, and photo stay on your device.
+  catalog progress, favorites, profile, and photo stay on your device.
 - **Backup is optional and goes to your own Google Drive**, in a private
   app-specific folder we cannot read.
 - **We do not ask for your legal name, email address, phone number, contacts,
@@ -54,7 +54,7 @@ If you do not agree with this policy, please do not use the Service.
 |---|---|---|
 | Trainer profile | Display name, trainer ID, gender, home region, favourite types, personal tagline | App-private database on your device |
 | Profile photo | An image you select with Android's system photo picker | Copied into app-private internal storage |
-| Gameplay content | Teams, builds, nicknames, My Pokédex entries, favorites, badges | App-private database on your device |
+| Gameplay content | Teams, builds, nicknames, catalog entries, favorites, badges | App-private database on your device |
 | Settings | Theme, font, layout, search mode, analytics and crash-reporting switches, ad-free timer | App-private preferences on your device |
 
 This data is used only to run the app's features. **We do not receive it.** It is
@@ -71,7 +71,7 @@ your photo library, and it does not request camera or microphone access.
 ### 2.2 Google Drive backup (optional, off by default)
 
 If you connect Google Drive and start a backup, the app sends a JSON snapshot of
-your trainer profile, teams, builds, Pokédex entries, favorites, and settings to
+your trainer profile, teams, builds, catalog entries, favorites, and settings to
 the **private `appDataFolder` of your own Google Drive account**. This uses the
 `drive.appdata` OAuth scope, so the files are not visible in your normal Drive
 list and are only accessible to Pocketarium.
@@ -144,7 +144,7 @@ unresponsive, Crashlytics collects:
 - a randomly generated Crashlytics installation identifier.
 
 This is used to diagnose and fix defects. It does not include your teams,
-Pokédex progress, trainer name, or photo. You can turn it off in
+catalog progress, trainer name, or photo. You can turn it off in
 **Settings → Analytics → Crash reporting**.
 
 ### 2.6 Network requests
@@ -152,7 +152,7 @@ Pokédex progress, trainer name, or photo. You can turn it off in
 The app makes HTTPS requests to:
 
 - Google servers (ads, analytics if enabled, crash reporting, Drive if enabled);
-- `raw.githubusercontent.com`, to fetch Pokémon artwork when a bundled asset is
+- `raw.githubusercontent.com`, to fetch creature artwork when a bundled asset is
   missing;
 - `pokeapi.co`-derived data is bundled in the app at build time; the app does not
   send your data to PokéAPI.
@@ -384,16 +384,16 @@ We do not currently respond to browser "Do Not Track" signals.
 
 ---
 
-## 13. Third-party links and Pokémon trademarks
+## 13. Third-party links and trademarks
 
 The app links to third-party sites (for example PokéAPI, Google, and font and icon
 projects). We are not responsible for their privacy practices; review their
 policies.
 
-Pokémon, Pokémon character names, and Pokémon artwork are trademarks of Nintendo,
-Creatures Inc., and GAME FREAK inc. Pocketarium is an unofficial fan-made
-application and is not affiliated with, endorsed, or sponsored by Nintendo,
-GAME FREAK, or The Pokémon Company.
+Third-party character names, artwork, and related marks are trademarks of their
+respective owners, including Nintendo, Creatures Inc., and GAME FREAK inc.
+Pocketarium is an unofficial fan-made application and is not affiliated with,
+endorsed, or sponsored by Nintendo, GAME FREAK, or their affiliates.
 
 ---
 

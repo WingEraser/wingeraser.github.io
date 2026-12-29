@@ -15,7 +15,7 @@ by uninstalling the app, or by emailing us.
 1. Open **Settings → Data → Delete all data**.
 2. Confirm the warning.
 
-This permanently deletes your trainer profile, photo, teams, builds, Pokédexes,
+This permanently deletes your trainer profile, photo, teams, builds, catalogs,
 favorites, and app settings from this device.
 
 If you have used Google Drive backup, tick **"Also delete backups stored in

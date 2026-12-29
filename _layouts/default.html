@@ -8,7 +8,7 @@
     {%- assign meta_image = page.og_image | default: '/assets/img/pocketarium-banner.png' -%}
     {%- assign og_image_width = page.og_image_width | default: 1024 -%}
     {%- assign og_image_height = page.og_image_height | default: 500 -%}
-    {%- assign og_image_alt = page.og_image_alt | default: 'Pocketarium — Every Pokémon. One pocket.' -%}
+    {%- assign og_image_alt = page.og_image_alt | default: 'Pocketarium — Every Creature. One Pocket.' -%}
     <title>{{ meta_title }}</title>
     <meta name="description" content="{{ meta_description | escape }}">
     <meta name="author" content="Wing Eraser">
@@ -47,9 +47,9 @@
         <nav class="site-nav" aria-label="Primary">
           <a class="nav-app" href="{{ '/pocketarium/#features' | relative_url }}">Features</a>
           <a class="nav-app" href="{{ '/pocketarium/#screenshots' | relative_url }}">Screenshots</a>
-          <a class="nav-app" href="{{ '/pocketarium/#download' | relative_url }}">Download</a>
+          <a class="nav-app" href="{{ '/pocketarium/#testing' | relative_url }}">Closed testing</a>
           <a class="nav-app" href="{{ '/pocketarium/privacy/' | relative_url }}">Privacy</a>
-          <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.wingeraser.pocketarium" target="_blank" rel="noopener">Get the app</a>
+          <a class="nav-cta" href="https://groups.google.com/g/pocketarium-testers" target="_blank" rel="noopener">Join testing</a>
         </nav>
         {% endif %}
       </div>
@@ -84,7 +84,7 @@
       </div>
       <div class="wrap footer-legal">
         {% if is_pocketarium %}
-        <p>Pocketarium</p> is an unofficial, fan-made app. It is not affiliated with, endorsed by, sponsored by, or approved by Nintendo, Creatures Inc., GAME FREAK inc., or The Pokémon Company. Pokémon and Pokémon character names are trademarks of their respective owners. Pokémon data is provided by PokéAPI.</p>
+        <p>Pocketarium is an unofficial, fan-made app. It is not affiliated with, endorsed by, sponsored by, or approved by Nintendo, Creatures Inc., GAME FREAK inc., or their affiliates. Third-party character names, artwork, and related media are trademarks and copyrights of their respective owners. Data is provided by PokéAPI.</p>
         {% endif %}
         <p>© 2026 Wing Eraser</p>
       </div>
